@@ -25,4 +25,25 @@ Use Helm charts to deploy applications to Kubernetes clusters with ease, simplif
 
 
 ### Kubernetes as a Service: 
-Rancher can provision Kubernetes clusters on-demand, making it easy for developers to quickly spin up a new cluster for development, testing, or production environments.
+Rancher can provision Kubernetes clusters on-demand, making it easy for developers to quickly spin up a new cluster for development, testing, or production environments. 
+
+
+# quick start
+### 1. Get Started with Rancher
+To get started with Rancher, follow these installation steps:
+### For Docker:
+The simplest way to run Rancher locally is using Docker. Run the following command to start Rancher on your machine:
+docker run -d --restart=unless-stopped -p 80:80 -p 443:443 rancher/rancher:latest
+### For Kubernetes:
+Deploy Rancher to your existing Kubernetes cluster using Helm:
+
+Add the Rancher Helm repository:
+helm repo add rancher-stable https://releases.rancher.com/server-charts/stable
+helm repo update
+
+Install Rancher:
+helm install rancher rancher-stable/rancher --namespace cattle-system --set hostname=rancher.my.org
+
+Access Rancher by going to https://rancher.my.org.
+
+for more information visit https://ranchermanager.docs.rancher.com/getting-started/installation-and-upgrade
