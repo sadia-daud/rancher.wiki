@@ -87,3 +87,7 @@ Rancher Blog
 # Security and performance:
 https://www.rancher.com/categories/security-observability
 
+# general characteristics:
+This table will summarize the main features and characteristics of Rancher.
+here is the link https://1drv.ms/w/s!Auf5j_x0SepNe9bCkfVkAD4gwpg?e=iIFRol
+
